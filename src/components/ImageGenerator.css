@@ -1,0 +1,104 @@
+.ai-root {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at top, #111827 0%, #020617 100%);
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Header */
+.ai-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ai-header h1 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Main container */
+.ai-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.ai-container h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* Input Row */
+.ai-input-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.ai-input-row input {
+  flex: 1;
+  background: #020617;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 18px 20px;
+  font-size: 16px;
+  border-radius: 14px;
+  outline: none;
+}
+
+.ai-input-row input:focus {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.ai-input-row button {
+  background: white;
+  color: black;
+  border: none;
+  padding: 0 28px;
+  font-size: 16px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.ai-input-row button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Image Container */
+.ai-image-container {
+  width: 100%;
+  min-height: 420px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Generated Image */
+.ai-image-container img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Placeholder */
+.ai-placeholder {
+  opacity: 0.4;
+  font-size: 16px;
+}
+
+/* Loader */
+.ai-loader {
+  font-size: 18px;
+  opacity: 0.8;
+}
